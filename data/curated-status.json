@@ -1,0 +1,30 @@
+{
+  "hf8_activation_height": null,
+  "hf8_activation_note": "HF8 activation height and date not published yet; estimated Q1 2027 via hard fork booster",
+  "hf8_activation_source": "https://blog.zano.org/zanos-path-forward-our-priorities-for-the-months-ahead/",
+  "hf8_activation_source_date": "2026-11-12",
+  "releases_override": null,
+  "activation_override": null,
+  "node_adoption": {
+    "status": "UNKNOWN",
+    "percentage": null,
+    "threshold": null,
+    "evidence": "No public node-version source found",
+    "source": null,
+    "source_date": "2026-12-08"
+  },
+  "sides": {
+    "audit": {
+      "status": "WAITING",
+      "evidence": "No published Gateway audit report yet; HF7 supply audits passed, full Gateway audit estimated Q1 2027",
+      "source": "https://blog.zano.org/zanos-path-forward-our-priorities-for-the-months-ahead/",
+      "source_date": "2026-12-08"
+    },
+    "thorchain": {
+      "status": "WAITING",
+      "evidence": "THORChain integration committed but gated on Gateway Address return after independent audit",
+      "source": "https://blog.thorchain.org/zanos-recovery-plan-and-the-road-to-thorchain",
+      "source_date": "2026-12-08"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zano-gateway-hf8-readiness-tracker"
+version = "0.1.0"
+description = "Read-only CLI and static HTML readiness tracker for Zano Gateway Addresses and Hard Fork 8 (HF8)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+gateway-hf8 = "gateway_hf8_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
